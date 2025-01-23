@@ -1,0 +1,6 @@
+{
+    launchGame()
+
+    //popup functions
+    displayClosePopup()
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AzerType</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Scripts JS -->
+    <script src="scripts/config.js" defer></script>
+    <script src="scripts/popup.js" defer></script>
+    <script src="scripts/script.js" defer></script>
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/theme.js" defer></script>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="themeSwitcher">
+            <div><span></span></div>
+            <span class="text">Dark</span>
+        </div>
+        <h1>AzerType</h1>
+        <h2>The application to type quickly !</h2>
+        <h3>AzerType is an online app to learn to type quickly on the keyboard :)</h3>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+        <div class="optionsZone">
+            <p>Choose your option and type the text inside the input beside.</p>
+            <div class="optionsSource">
+                <input type="radio" name="optionSource" id="words" value="1" checked>
+                <label for="words">Words</label>
+                <input type="radio" name="optionSource" id="sentenses" value="2">
+                <label for="sentenses">Sentenses</label>
+            </div>
+        </div>
+
+        <div class="propositionZone">
+            <span>Hello</span>
+        </div>
+
+        <div class="typeZone">
+            <input type="text" id="userInput" name="userInput" autocomplete="off">
+            <button id="validateBtn">Validate</button>
+        </div>
+
+        <div class="scoreZone">
+            Your score : <span>0</span>
+        </div>
+
+        <div class="shareZone">
+            <button>Share</button>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <span></span>
+        @Copyright : OC, Christophe, 2024
+    </footer>
+
+    <!-- Popup de partage -->
+    <div class="popupBackground">
+        <div class="popup">
+            <button id="closePopup">X</button>
+            <div>Share your score</div>
+            <form novalidate>
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Votre nom" autocomplete="name">
+                <label for="email">With whom do you want to share your score ?</label>
+                <input type="email" id="email" name="email" placeholder="name@domaine.com" autocomplete="email">
+                <button id="sendMailBtn">Send</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
