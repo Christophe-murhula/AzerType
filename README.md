@@ -56,4 +56,4 @@ Contributions are welcome! Please follow these steps to contribute:
 
 ## Contact
 
-For any questions or feedback, please contact [yourname@example.com](mailto:christophemurphy6@gmail.com).
+For any questions or feedback, please contact [christophemurphy6@gmail.com](mailto:christophemurphy6@gmail.com).
